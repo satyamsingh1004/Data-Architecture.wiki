@@ -7,4 +7,10 @@
 
   ![image](https://github.com/user-attachments/assets/8b593e3f-a0b6-431f-b886-eff5936e4ba4)
 
+* Liquid Clustering
+  No more partitions
+
+* Deletion Vectors
+  Deletes, Updates & Merges are written to a deletion vector file
+
 
