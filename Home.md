@@ -3,3 +3,5 @@
 
 * Veracity: Veracity is about the accuracy and reliability of data.  
 
+* Value: Value, the most important V, relates to the usefulness and relevance of data.  
+
