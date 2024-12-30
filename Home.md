@@ -8,5 +8,9 @@ dictions about future events and trends. This allows businesses to be proactive,
 * glorified file system
 * In contrast to a relational data warehouse, a data lake is schema-on-read, meaning that no up-front work is needed to put data in the data lake
 
+### Data Lakehouse
+* This uses a transactional storage software layer that runs on top of an existing data lake and makes it work more like a relational database
+
+
 
 
