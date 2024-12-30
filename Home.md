@@ -4,4 +4,8 @@
 * Predictive analysis is a type of data analysis that involves using statistical algorithms and machine learning to analyze historical data and make pre‐
 dictions about future events and trends. This allows businesses to be proactive, not just reactive.
 
+### Data lake
+* glorified file system
+
+
 
