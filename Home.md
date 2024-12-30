@@ -16,6 +16,9 @@ dictions about future events and trends. This allows businesses to be proactive,
 * In a data mesh, data is kept within several domains within a company, such as manufacturing, sales, and suppliers. Each domain has its own
 mini IT team that owns its data, cleans it, creates the analytical data, and makes it available. Each domain also has its own compute and storage infrastructure. This results in a decentralized architecture where data, people, and infrastructure are scaled out—the more domains you have, the more people and infrastructure you get. The system can handle more data, and IT is no longer a bottleneck.
 
+![image](https://github.com/user-attachments/assets/fc1baeb0-f602-48d0-b07c-4e242b59569c)
+
+
 
 
 
