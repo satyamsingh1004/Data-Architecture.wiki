@@ -10,6 +10,7 @@ dictions about future events and trends. This allows businesses to be proactive,
 
 ### Data Lakehouse
 * This uses a transactional storage software layer that runs on top of an existing data lake and makes it work more like a relational database
+* The competing open source options for this layer include Delta Lake, Apache Iceberg, and Apache Hudi. 
 
 
 
