@@ -1,7 +1,3 @@
 
-* ![image](https://github.com/user-attachments/assets/c2bcd99c-03ce-404d-9255-8bc47fd95aff)  
-
-* Veracity: Veracity is about the accuracy and reliability of data.  
-
-* Value: Value, the most important V, relates to the usefulness and relevance of data.  
+<img width="484" alt="image" src="https://github.com/user-attachments/assets/03be8d30-cfda-43ff-9e27-ee44a5128186" />
 
