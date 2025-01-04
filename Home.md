@@ -21,6 +21,8 @@ mini IT team that owns its data, cleans it, creates the analytical data, and mak
 * What a Data Warehouse Is Not
   * A data warehouse is not a just copy of a source database from an operational system
 
+* RDW could be a data mart (which contains a subset of the RDW data for a specific group of people
+
 
 
 
