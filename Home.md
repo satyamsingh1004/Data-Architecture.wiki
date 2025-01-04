@@ -18,6 +18,9 @@ mini IT team that owns its data, cleans it, creates the analytical data, and mak
 
 ![image](https://github.com/user-attachments/assets/fc1baeb0-f602-48d0-b07c-4e242b59569c)
 
+* What a Data Warehouse Is Not
+  * A data warehouse is not a just copy of a source database from an operational system
+
 
 
 
