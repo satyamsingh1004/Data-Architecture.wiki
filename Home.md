@@ -26,6 +26,9 @@ mini IT team that owns its data, cleans it, creates the analytical data, and mak
 ### Data Lake
 * The first best practice is to logically divide the data lake into multiple layers (also called zones) corresponding to increasing levels of data quality
 
+### Data Marts
+* A data mart is a subset of the data warehouse
+
 
 
 
