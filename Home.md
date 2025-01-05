@@ -29,6 +29,10 @@ mini IT team that owns its data, cleans it, creates the analytical data, and mak
 ### Data Marts
 * A data mart is a subset of the data warehouse
 
+### Data Hubs
+* A centralized data storage and management system used for data exchange
+
+
 
 
 
