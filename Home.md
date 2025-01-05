@@ -31,7 +31,7 @@ mini IT team that owns its data, cleans it, creates the analytical data, and mak
 
 ### Data Hubs
 * A centralized data storage and management system used for data exchange. It acts as an intermediary for data exchange, collaboration,
-and governance.
+and governance. Its main goal is data integration and distribution.
 
 
 
