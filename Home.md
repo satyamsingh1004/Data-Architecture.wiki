@@ -23,6 +23,9 @@ mini IT team that owns its data, cleans it, creates the analytical data, and mak
 
 * RDW could be a data mart (which contains a subset of the RDW data for a specific group of people
 
+### Data Lake
+* The first best practice is to logically divide the data lake into multiple layers (also called zones) corresponding to increasing levels of data quality
+
 
 
 
