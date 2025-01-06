@@ -33,6 +33,10 @@ mini IT team that owns its data, cleans it, creates the analytical data, and mak
 * A centralized data storage and management system used for data exchange. It acts as an intermediary for data exchange, collaboration,
 and governance. Its main goal is data integration and distribution.
 
+### Master Data Management
+* If you are creating a star schema (see Chapter 8), the mastered records would be your dimension tables, which would then be joined to your fact tables (which are not mastered).
+
+
 
 
 
