@@ -1,3 +1,9 @@
+### Lambda Architecture
+![image](https://github.com/user-attachments/assets/fdd8466f-8bdb-413d-9953-fbaab9507583)
+
+
+
+
 
 <img width="484" alt="image" src="https://github.com/user-attachments/assets/585c6c0a-510e-42fc-b412-4684403f49e0" />
 
