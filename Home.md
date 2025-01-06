@@ -1,4 +1,7 @@
 ### Lambda Architecture
+ * Dual Data Model
+ * Single unified view
+ * Decoupled/Dual processing layers
 ![image](https://github.com/user-attachments/assets/fdd8466f-8bdb-413d-9953-fbaab9507583)
 
 
