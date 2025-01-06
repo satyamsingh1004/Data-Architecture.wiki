@@ -37,7 +37,8 @@ and governance. Its main goal is data integration and distribution.
 * If you are creating a star schema (see Chapter 8), the mastered records would be your dimension tables, which would then be joined to your fact tables (which are not mastered).
 
 
-* Like data virtualization, data federation creates a united view of data from multiple data sources. Data virtualization, however, is a broader concept that encompasses data federation as well as data transformation, caching, security, and governance.
+* Like data virtualization, data federation creates a united view of data from multiple data sources. Data virtualization, however, is a broader concept that encompasses data federation as well as data transformation, caching, security, and governance. The better data virtualization tools provide features that help with performance, such as query optimization, query pushdown, and caching. You may see tools with these
+features called data virtualization and tools without them called data federation.
 
 
 
