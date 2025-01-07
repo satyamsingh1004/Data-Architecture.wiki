@@ -8,6 +8,8 @@
 
 * The Lambda architecture is designed for stateless processing and may not be well suited for applications that require maintaining state across multiple events.
 
+*  If you need stateful processing or to handle high volumes of real-time data, you may want to consider the Kappa architecture.
+
 <img width="484" alt="image" src="https://github.com/user-attachments/assets/585c6c0a-510e-42fc-b412-4684403f49e0" />
 
 * Predictive analysis is a type of data analysis that involves using statistical algorithms and machine learning to analyze historical data and make pre‐
