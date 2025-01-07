@@ -4,9 +4,7 @@
  * Decoupled/Dual processing layers
 ![image](https://github.com/user-attachments/assets/fdd8466f-8bdb-413d-9953-fbaab9507583)
 
-
-
-
+* The Lambda architecture is designed for both batch and real-time processing, but it may not be as efficient at handling high volumes of real-time data as the Kappa architecture, which is specifically designed for real-time processing.
 
 <img width="484" alt="image" src="https://github.com/user-attachments/assets/585c6c0a-510e-42fc-b412-4684403f49e0" />
 
