@@ -10,6 +10,11 @@
 
 *  If you need stateful processing or to handle high volumes of real-time data, you may want to consider the Kappa architecture.
 
+### Kappa Architecture
+* As opposed to the Lambda architecture, which is designed to handle both real-time and batch data, Kappa is designed to handle just real-time data
+* In the Kappa architecture, all processing is stateless. This means that each event is processed independently, without relying on the state of previous events. 
+
+
 <img width="484" alt="image" src="https://github.com/user-attachments/assets/585c6c0a-510e-42fc-b412-4684403f49e0" />
 
 * Predictive analysis is a type of data analysis that involves using statistical algorithms and machine learning to analyze historical data and make pre‐
