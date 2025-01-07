@@ -14,6 +14,8 @@
 * As opposed to the Lambda architecture, which is designed to handle both real-time and batch data, Kappa is designed to handle just real-time data
 * In the Kappa architecture, all processing is stateless. This means that each event is processed independently, without relying on the state of previous events. 
 
+![image](https://github.com/user-attachments/assets/4143af7c-31ba-4b6f-bbae-7fadb32c92ba)
+
 
 <img width="484" alt="image" src="https://github.com/user-attachments/assets/585c6c0a-510e-42fc-b412-4684403f49e0" />
 
