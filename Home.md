@@ -97,6 +97,9 @@ You can do reporting from a cube or a data mart, but I recommend reporting from 
 The cube’s advantages include: 
 It acts as a semantic layer. • It can handle many concurrent users. • Its data is aggregated for better performance. • You don’t have to deal with joins or relationships. • It can contain hierarchies and KPIs. • It has row-level security, which enhances data privacy by restricting user access to specific rows in a database. • It offers advanced time calculations, which help you understand patterns and trends in data over time, like year-over-year sales growth.
 
+*Kimball’s bottom-up approach suggests building individual data marts first and then combining them into a full data warehouse, whereas Inmon’s top-down approach advocates creating a comprehensive data warehouse first, then deriving data marts from it.
+
+
 
 
 
