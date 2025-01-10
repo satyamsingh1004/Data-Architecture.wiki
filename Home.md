@@ -93,6 +93,10 @@ when data lakes started to become popular, both methodologies incorporated them.
 
 ![image](https://github.com/user-attachments/assets/a77ce25d-32f1-4d89-8843-6544dd240917)
 
+You can do reporting from a cube or a data mart, but I recommend reporting from the cube where possible. 
+The cube’s advantages include: 
+It acts as a semantic layer. • It can handle many concurrent users. • Its data is aggregated for better performance. • You don’t have to deal with joins or relationships. • It can contain hierarchies and KPIs. • It has row-level security, which enhances data privacy by restricting user access to specific rows in a database. • It offers advanced time calculations, which help you understand patterns and trends in data over time, like year-over-year sales growth.
+
 
 
 
