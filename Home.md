@@ -83,6 +83,11 @@ Performance
 Inmon’s Top-Down Methodology:
 ![image](https://github.com/user-attachments/assets/4aeff025-8947-4cf5-bf14-72f62651977d)
 
+Kimball’s Bottom-Up Methodology :
+
+![image](https://github.com/user-attachments/assets/771832b0-8264-413d-a8c0-53a697de36b3)
+
+
 
 
 
