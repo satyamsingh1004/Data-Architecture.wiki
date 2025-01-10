@@ -63,6 +63,25 @@ features called data virtualization and tools without them called data federatio
 ![image](https://github.com/user-attachments/assets/2caa23d8-bddf-4e44-94d6-41ae3ad49ea9)
 
 
+A data vault model is built around three kinds of entities:
+Hubs:
+Hubs are the central business entities in the model, representing key business concepts such as customers or products. Hubs are typically modeled as a single table with a unique identifier (such as a primary key) and a set of attributes.
+
+Links:
+Links model the relationships between hubs, typically as a separate table. A link table contains a set of foreign keys that reference the primary keys of the related hubs
+
+Satellites:
+Satellites store descriptive attributes about a hub or link, such as changes to the data over time. They are typically modeled as separate tables and linked to a hub or link table through a foreign key.
+
+They are often used in conjunction with other data-modeling techniques, such as dimensional modeling, to provide a comprehensive and flexible data architecture that can be integrated easily with other systems and applications.
+
+the main disadvantages of the data vault methodology:
+Complexity
+Data duplication
+Performance
+
+Inmon’s Top-Down Methodology:
+![image](https://github.com/user-attachments/assets/4aeff025-8947-4cf5-bf14-72f62651977d)
 
 
 
