@@ -87,6 +87,13 @@ Kimball’s Bottom-Up Methodology :
 
 ![image](https://github.com/user-attachments/assets/771832b0-8264-413d-a8c0-53a697de36b3)
 
+It really boils down to two differences. First, the Inmon methodology creates a normalized DW before creating data marts, while the Kimball methodology skips the normalized DW. Second, the Inmon methodology uses a physical EDW, while the Kimball methodology uses a conformed EDW but no physical EDW
+
+when data lakes started to become popular, both methodologies incorporated them. Kimball incorporates data lakes alongside data marts in the DW bus, and both Inmon and Kimball allow data lakes to replace relational staging tables.
+
+![image](https://github.com/user-attachments/assets/a77ce25d-32f1-4d89-8843-6544dd240917)
+
+
 
 
 
