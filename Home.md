@@ -60,6 +60,13 @@ and governance. Its main goal is data integration and distribution.
 * Like data virtualization, data federation creates a united view of data from multiple data sources. Data virtualization, however, is a broader concept that encompasses data federation as well as data transformation, caching, security, and governance. The better data virtualization tools provide features that help with performance, such as query optimization, query pushdown, and caching. You may see tools with these
 features called data virtualization and tools without them called data federation.
 
+![image](https://github.com/user-attachments/assets/2caa23d8-bddf-4e44-94d6-41ae3ad49ea9)
+
+
+
+
+
+
 
 
 
