@@ -6,3 +6,5 @@
   * Self-serve data infrastructure
   * Federated computational governance
   * Data contracts
+
+* Ecosystem of data products instead of centralized data platform
