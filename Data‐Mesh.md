@@ -5,9 +5,7 @@
   * Data as product
   * Self-serve data infrastructure
   * Federated computational governance
-  * Data contracts
-
-  
+  * Data contracts    
+ 
 * Ecosystem of data products instead of centralized data platform
-
 * Data as asset --> Data as product
