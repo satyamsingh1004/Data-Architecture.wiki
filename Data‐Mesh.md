@@ -7,6 +7,7 @@
   * Federated computational governance
   * Data contracts
 
+  
 * Ecosystem of data products instead of centralized data platform
 
 * Data as asset --> Data as product
