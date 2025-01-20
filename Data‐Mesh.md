@@ -1,4 +1,6 @@
 * **Data Mesh a decentralized model that helps scale analytics adoption beyond a single platform or team**
+* Ecosystem of data products instead of centralized data platform
+* Data as asset --> Data as product
 
 ### Principals of data mesh
   * Domain driven data ownership
@@ -7,5 +9,5 @@
   * Federated computational governance
   * Data contracts    
  
-* Ecosystem of data products instead of centralized data platform
-* Data as asset --> Data as product
+
+
