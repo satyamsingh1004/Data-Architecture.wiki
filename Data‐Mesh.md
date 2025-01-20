@@ -1,0 +1,1 @@
+* **Data Mesh a decentralized model that helps scale analytics adoption beyond a single platform or team**
