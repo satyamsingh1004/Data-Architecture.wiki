@@ -6,3 +6,5 @@
 *  ELT has gained popularity for use with data lakes. Efficient with high-volume and unstructured data
 
 ### Batch processing vs Real Time processing
+
+### SMP vs MPP system
