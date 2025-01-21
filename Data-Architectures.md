@@ -24,6 +24,15 @@
 * Predictive analysis is a type of data analysis that involves using statistical algorithms and machine learning to analyze historical data and make pre‐
 dictions about future events and trends. This allows businesses to be proactive, not just reactive.
 
+
+### Data Architectures
+* Relational Datawarehouse
+* Modern Datawarehouse -  combines an RDW with a data lake
+   
+![image](https://github.com/user-attachments/assets/7c32d932-ff7e-403f-9e0a-359b70ab49d2)
+
+
+
 ### Data lake
 * glorified file system
 * In contrast to a relational data warehouse, a data lake is schema-on-read, meaning that no up-front work is needed to put data in the data lake
