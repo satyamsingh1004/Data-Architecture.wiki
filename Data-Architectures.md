@@ -28,6 +28,7 @@ dictions about future events and trends. This allows businesses to be proactive,
 ### Data Architectures
 * Relational Datawarehouse
 * Modern Datawarehouse -  combines an RDW with a data lake
+* Data fabric - The data fabric architecture contains all of the components of the MDW but adds several features: data access policies, a metadata catalog, master data management (MDM), data virtualization, real-time processing, APIs, services, and products.
    
 ![image](https://github.com/user-attachments/assets/7c32d932-ff7e-403f-9e0a-359b70ab49d2)
 
