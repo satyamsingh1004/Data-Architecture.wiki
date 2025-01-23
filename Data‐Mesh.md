@@ -20,6 +20,9 @@
 * A big difference between data mesh and those other data architectures is that data mesh is decentralized.  
 * Data products are consumed through data contracts, which are agreements between data domains or data products that define the format and structure of 
   the data exchange between a producer and a consumer.
+* The data contract is a very rich document that typically contains metadata, data schemas, data transformation info, and data access rules. It also 
+  contains information on how other domains, products, or consumers will access the data product, typically through APIs, a database, a standard
+  file format, an event stream, or a graph.
  
 
 
