@@ -11,7 +11,12 @@
     like.
   * Self-serve data infrastructure: it relies on automated infrastructure provisioning
   * Federated computational governance:  it uses governance to ensure that all the independent data products are secure and follow global rules.
-  * Data contracts    
+  * Data contracts  
+
+
+***
+
+* modern data warehouse, data fabric, and data lakehouse are all centralized architectures where all analytical data is created and owned by the IT team.    
  
 
 
