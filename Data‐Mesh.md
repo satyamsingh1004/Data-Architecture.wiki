@@ -16,7 +16,8 @@
 
 ***
 
-* modern data warehouse, data fabric, and data lakehouse are all centralized architectures where all analytical data is created and owned by the IT team.    
+* modern data warehouse, data fabric, and data lakehouse are all centralized architectures where all analytical data is created and owned by the IT team.  
+* A big difference between data mesh and those other data architectures is that data mesh is decentralized.  
  
 
 
