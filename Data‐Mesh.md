@@ -1,6 +1,8 @@
 * **Data Mesh a decentralized data architecture model that helps scale analytics adoption beyond a single platform or team**
 * Ecosystem of data products instead of centralized data platform
 * Data as asset --> Data as product
+* The technology used to build a data mesh could follow the modern data warehouse, data fabric, or data lakehouse architecture or domains could even 
+  follow different architectures.
 
 ### Principals of data mesh
   * Domain driven data ownership:
