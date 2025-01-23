@@ -1,4 +1,4 @@
-* **Data Mesh a decentralized model that helps scale analytics adoption beyond a single platform or team**
+* **Data Mesh a decentralized data architecture model that helps scale analytics adoption beyond a single platform or team**
 * Ecosystem of data products instead of centralized data platform
 * Data as asset --> Data as product
 
