@@ -18,6 +18,8 @@
 
 * modern data warehouse, data fabric, and data lakehouse are all centralized architectures where all analytical data is created and owned by the IT team.  
 * A big difference between data mesh and those other data architectures is that data mesh is decentralized.  
+* Data products are consumed through data contracts, which are agreements between data domains or data products that define the format and structure of 
+  the data exchange between a producer and a consumer.
  
 
 
