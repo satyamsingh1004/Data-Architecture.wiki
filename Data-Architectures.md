@@ -46,7 +46,8 @@ data fabric architecture, an advanced evolution of the MDW designed to enhance d
 
 ### Data Lakehouse
 * This uses a transactional storage software layer that runs on top of an existing data lake and makes it work more like a relational database
-* The competing open source options for this layer include Delta Lake, Apache Iceberg, and Apache Hudi. 
+* The competing open source options for this layer include Delta Lake, Apache Iceberg, and Apache Hudi.
+* Delta Lake supports the Lambda architecture  
 * Unlike processing ACID transactions in a relational database, such as SQL Server, Delta Lake ACID support is constrained to a single Delta Table. 
   Executing DML over more than one Delta Table in a Delta Lake will not guarantee ACID integrity. With a relational database, ACID integrity works with 
   DML transactions that span multiple tables.
