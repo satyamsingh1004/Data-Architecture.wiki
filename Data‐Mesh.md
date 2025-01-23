@@ -5,7 +5,8 @@
 ### Principals of data mesh
   * Domain driven data ownership:
      It requires independent teams within designated domains to own their analytical data. 
-  * Data as product
+  * Data as product:  data is treated and served as a product to help the data consumer to discover, trust, and utilize it for whatever purpose they 
+    like.
   * Self-serve data infrastructure
   * Federated computational governance
   * Data contracts    
