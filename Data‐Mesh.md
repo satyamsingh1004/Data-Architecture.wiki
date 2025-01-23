@@ -7,8 +7,8 @@
      It requires independent teams within designated domains to own their analytical data. 
   * Data as product:  data is treated and served as a product to help the data consumer to discover, trust, and utilize it for whatever purpose they 
     like.
-  * Self-serve data infrastructure
-  * Federated computational governance
+  * Self-serve data infrastructure: it relies on automated infrastructure provisioning
+  * Federated computational governance:  it uses governance to ensure that all the independent data products are secure and follow global rules.
   * Data contracts    
  
 
