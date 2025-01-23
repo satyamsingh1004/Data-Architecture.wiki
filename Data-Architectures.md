@@ -29,6 +29,7 @@ dictions about future events and trends. This allows businesses to be proactive,
 * Relational Datawarehouse
 * Modern Datawarehouse -  combines an RDW with a data lake
 * Data fabric - The data fabric architecture contains all of the components of the MDW but adds several features: data access policies, a metadata catalog, master data management (MDM), data virtualization, real-time processing, APIs, services, and products.
+  Data fabric is a data management approach that focuses on providing a unified and integrated view of data across multiple sources, systems, and locations. It acts as a virtual layer that enables seamless access, integration, and analysis of data, regardless of its physical location or format. Data fabric leverages technologies such as data virtualization, data integration, and data governance to create a cohesive and agile data environment.
    
 ![image](https://github.com/user-attachments/assets/7c32d932-ff7e-403f-9e0a-359b70ab49d2)
 
