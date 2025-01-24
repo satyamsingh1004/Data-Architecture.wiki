@@ -6,3 +6,6 @@
 ### Data Domains
 * Source-aligned domain data
 * Consumer-aligned domain data
+
+### Operational Data Store (ODS)
+* An operational data store (ODS) is a central database that aggregates operational and transactional data from multiple systems and stores it in its original format, storing it as is to support operational reporting and decision-making. 
