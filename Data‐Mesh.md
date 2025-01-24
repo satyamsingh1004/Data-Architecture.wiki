@@ -13,6 +13,7 @@
   * Federated computational governance:  it uses governance to ensure that all the independent data products are secure and follow global rules.
   * Data contracts  
 
+![image](https://github.com/user-attachments/assets/c3ce2df6-59ed-4c7b-8f5c-075232fa6e3d)
 
 ***
 
