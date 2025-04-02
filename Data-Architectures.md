@@ -19,16 +19,7 @@
 
     
 
-<img width="484" alt="image" src="https://github.com/user-attachments/assets/585c6c0a-510e-42fc-b412-4684403f49e0" />
-
-* Predictive analysis is a type of data analysis that involves using statistical algorithms and machine learning to analyze historical data and make pre‐
-dictions about future events and trends. This allows businesses to be proactive, not just reactive.
-
-
 ### Data Architectures
-
-![image](https://github.com/user-attachments/assets/f943e7e2-c7c6-4568-8f55-7ba6c77106f9)
-
 
 * Relational Datawarehouse
 * Modern Datawarehouse -  combines an RDW with a data lake
