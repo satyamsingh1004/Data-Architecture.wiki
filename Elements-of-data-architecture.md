@@ -1,3 +1,7 @@
+### Goal
+ Enable an organization to manage and leverage its data assets effectively in order to support its business objectives and decision-making processes.
+
+### Elements
 * Data storage
   Specify where data is stored, and how it is organized.
 * Data processing
