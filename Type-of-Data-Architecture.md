@@ -16,6 +16,7 @@
 
 ### Data Lakehouse
 *  Lakehouse has a transactional storage software layer that runs on top of an existing data lake and makes it work more like a relational database.
+*  Open source options are Delta Lake, Apache Iceberg
 
 
 
