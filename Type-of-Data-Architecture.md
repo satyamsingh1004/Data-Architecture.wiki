@@ -14,5 +14,8 @@
 ### Data Fabric
 * A Data Fabric is a way to seamlessly connect and manage all of a company's data, making it easily accessible and usable, no matter where it's stored.
 
+### Data Lakehouse
+
+
 
 
