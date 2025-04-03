@@ -11,4 +11,8 @@
 * It’s a “best of both worlds” approach: the data lake is for staging and preparing data, and data scientists use it to build machine learning models; 
   the data warehouse is for serving, security, and compliance, and business users do their querying and reporting with it.
 
+### Data Fabric
+* A Data Fabric is a way to seamlessly connect and manage all of a company's data, making it easily accessible and usable, no matter where it's stored.
+
+
 
