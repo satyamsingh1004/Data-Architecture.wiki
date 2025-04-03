@@ -19,6 +19,7 @@
 *  Open source options are Delta Lake, Apache Iceberg, and Apache Hudi
 
 ### Data Mesh
+* The centralized data architecture approaches brings three main challenges: data ownership, data quality, and organizational/technical scaling
 
 
 
