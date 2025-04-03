@@ -20,6 +20,9 @@
 
 ### Data Mesh
 * The centralized data architecture approaches brings three main challenges: data ownership, data quality, and organizational/technical scaling
+* In a data mesh, data is kept within several domains within a company, such as manufacturing, sales, and suppliers. Each domain has its own mini IT 
+  team that owns its data, cleans it, creates the analytical data, and makes it available. Each domain also has its own compute and storage 
+  infrastructure. This results in a decentralized architecture where data, people, and infrastructure are scaled out
 
 
 
