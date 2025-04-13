@@ -13,5 +13,6 @@
 ![image](https://github.com/user-attachments/assets/d423bedc-09a2-466a-9cfd-f150d1a92c73)
 
 ### Modern Data Warehouse
+* architectures that place data lakes side by side with relational data warehouses to form the data architecture we now call the modern data warehouse (MDW)
  
 
