@@ -16,6 +16,8 @@
 * architectures that place data lakes side by side with relational data warehouses to form the data architecture we now call the modern data warehouse (MDW)
 
 ![image](https://github.com/user-attachments/assets/7c4e6eea-9b5d-4482-aca9-30ce8f638e3e)
+* the data lake is for staging and preparing data, and data scientists use it to build machine learning models; the data warehouse is for serving, 
+  security, and compliance, and business users do their querying and reporting with it. 
 
  
 
