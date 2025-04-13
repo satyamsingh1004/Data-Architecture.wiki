@@ -8,5 +8,8 @@
 ![image](https://github.com/user-attachments/assets/f7b908bb-8f49-44d3-93b8-087d6dde4b6d)
 
 ### Data Lake
-* A data lake is simply storage—unlike a relational data warehouse, there is no compute engine associated with it. 
+* A data lake is simply storage—unlike a relational data warehouse, there is no compute engine associated with it.
+
+![image](https://github.com/user-attachments/assets/d423bedc-09a2-466a-9cfd-f150d1a92c73)
+ 
 
