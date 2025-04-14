@@ -20,6 +20,8 @@
   security, and compliance, and business users do their querying and reporting with it. 
 
 ### Data Fabric
+![image](https://github.com/user-attachments/assets/e416ae2c-886a-4181-b5bc-b0e312b08e6b)
+
 
  
 
