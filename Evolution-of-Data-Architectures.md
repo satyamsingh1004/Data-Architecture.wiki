@@ -30,6 +30,9 @@
 * centralized approach brings three main challenges: data ownership,data quality, and organizational/technical scaling. The aim of the data mesh is to 
   solve these challenges.
 
+![image](https://github.com/user-attachments/assets/b4c82b33-e644-440a-8179-0c6edf86fc0d)
+
+
 
 
  
