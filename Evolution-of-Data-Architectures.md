@@ -21,9 +21,14 @@
 
 ### Data Fabric
 ![image](https://github.com/user-attachments/assets/e416ae2c-886a-4181-b5bc-b0e312b08e6b)
+* It doesn't necessarily move all data into one place but creates a cohesive view and access mechanism across disparate systems.
 
 ### Data Lakehouse
 ![image](https://github.com/user-attachments/assets/6f2578cd-0575-420e-a158-6ed5d9c42b45)
+
+### Data Mesh
+* centralized approach brings three main challenges: data ownership,data quality, and organizational/technical scaling. The aim of the data mesh is to 
+  solve these challenges.
 
 
 
