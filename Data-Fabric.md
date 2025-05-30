@@ -14,3 +14,10 @@
 
 ### Pros
 * Data fabric is not confined to a central storage system
+* unified governance framework across data assets and ensuring consistency
+* scalability
+* data security - enhanced security with centralized access controls
+* centralized data quality profiling and monitoring
+* breaks data silos
+* simplifies data integration
+* centralized compliance tracking and auditing
