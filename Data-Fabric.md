@@ -4,6 +4,7 @@
 * Data Silos
 
 ### Data Fabric
+* A Data Fabric is an integrated architecture that enables seamless access, integration, and management of data across an enterprise, regardless of where the data resides (on-premise, in cloud systems, or within SAAS applications) 
 * It unifies data across multiple systems.
 * It integrates and virtualizes data from different sources, including data warehouses, data lakes, and SAAS applications
 * It provides a unified access layer where data remain where it is but data become accessible to users across enterprise
