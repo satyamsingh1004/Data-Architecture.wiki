@@ -21,3 +21,11 @@
 * breaks data silos
 * simplifies data integration
 * centralized compliance tracking and auditing
+* reduced redundancy and latency
+* comprehensive data view
+* democratize data access
+
+### Architecture Diagrams
+![image](https://github.com/user-attachments/assets/085a4ec6-e0a6-40e9-8561-2a4e23d9fd99)
+
+
