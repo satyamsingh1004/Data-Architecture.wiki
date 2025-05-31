@@ -12,7 +12,8 @@
 * emergence of metadata design: metadata centric approach enables dynamic connections across diverse data environments.
 * Picture the data fabric weaving its way throughout your entire company, accumulating all of the data and providing it to everyone who needs it, 
   within your company or even outside it.
-* The most important aspect of the data fabric philosophy is that a data fabric solution can consume any and all data within the organization.
+* The most important aspect of the data fabric philosophy is that a data fabric solution can consume any and all data within the organization. a design 
+  concept that serves as an integrated layer (fabric) of data and connecting processes. 
 
 
 ### Pros
