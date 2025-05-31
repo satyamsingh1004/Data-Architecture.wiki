@@ -10,6 +10,8 @@
 * It provides a unified access layer where data remain where it is but data become accessible to users across enterprise
 * incorporated virtual layers to unify data views, reducing replication.
 * emergence of metadata design: metadata centric approach enables dynamic connections across diverse data environments.
+* Picture the data fabric weaving its way throughout your entire company, accumulating all of the data and providing it to everyone who needs it, 
+  within your company or even outside it.
 
 
 ### Pros
